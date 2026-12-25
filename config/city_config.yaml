@@ -1,0 +1,22 @@
+city:
+  name: "demo_city"
+  timezone: "Asia/Kolkata"
+  bounding_box:        # change these to any city later
+    min_lat: 12.90
+    max_lat: 13.20
+    min_lon: 80.10
+    max_lon: 80.35
+
+kafka:
+  bootstrap_servers: "localhost:9092"
+  topics:
+    weather: "weather_raw"
+    charger_status: "charger_status_raw"
+    charging_sessions: "charging_sessions_raw"
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "gridsync"
+  password: "gridsync"
+  name: "gridsync"
